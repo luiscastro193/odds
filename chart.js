@@ -15,7 +15,7 @@ let vegaLoaded = new Promise(resolve => {
 let lastDraw = 0;
 
 async function drawProbs(pos, neg) {
-	const drawId = lastDraw = (lastDraw + 1) % Number.MAX_SAFE_INTEGER;
+	const drawId = ++lastDraw;
 	chartElement.innerHTML = '';
 	
 	let data = [
